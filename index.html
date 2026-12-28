@@ -96,8 +96,8 @@
   .ticks li::before{content:"✓";position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--teal-l);color:var(--teal);font-weight:700;font-size:14px;display:grid;place-items:center}
 
   /* pricing */
-  .plans{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:stretch}
-  @media (max-width:1100px){.plans{grid-template-columns:repeat(2,1fr)}}
+  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+  @media (max-width:900px){.plans{grid-template-columns:repeat(2,1fr)}}
   .plan{background:#fff;border:1px solid var(--line);border-radius:22px;padding:32px 24px;display:flex;flex-direction:column}
   .plan.pop{border:2px solid var(--teal);box-shadow:0 20px 40px rgba(37,99,235,.15);position:relative}
   .plan.pop .badge{position:absolute;top:-14px;left:30px;background:var(--teal);color:#fff;font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;padding:5px 12px;border-radius:99px}
@@ -320,20 +320,6 @@
           <li>Books appointments over the phone</li>
           <li>Up to <b>1,000 call minutes</b></li>
           <li>Call summary emailed after every call</li>
-          <li>Setup included</li>
-        </ul>
-        <a href="#contact" class="btn btn-ghost">Book a demo</a>
-      </div>
-      <div class="plan">
-        <h3>Receptionist Max</h3>
-        <p class="for">For the busiest businesses with phones ringing all day</p>
-        <div class="price">$380 <span class="cur">CAD</span><small>per 30 days</small></div>
-        <ul>
-          <li>Everything in Growth</li>
-          <li>Books appointments over the phone</li>
-          <li>Up to <b>2,000 call minutes</b></li>
-          <li>Call summary emailed after every call</li>
-          <li>Need more minutes? Just ask</li>
           <li>Setup included</li>
         </ul>
         <a href="#contact" class="btn btn-ghost">Book a demo</a>
